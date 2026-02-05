@@ -1,0 +1,12 @@
+@mixin respond($breakpoint) {
+  @if $breakpoint == md {
+    @media (max-width: 768px) {
+      @content;
+    }
+  }
+  @if $breakpoint == sm {
+    @media (max-width: 576px) {
+      @content;
+    }
+  }
+}

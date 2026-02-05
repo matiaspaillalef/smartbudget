@@ -1,0 +1,10 @@
+.footer {
+  background-color: $color-dark;
+  color: white;
+  padding: $spacing-md 0;
+
+  &__text {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+}
